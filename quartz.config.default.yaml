@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: FAQ - IKPonto WEB
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   prefetch: viewport
   analytics:
     provider: plausible
-  locale: en-US
+  locale: pt-BR
   baseUrl: quartz.jzhao.xyz
   ignorePatterns:
     - private
