@@ -20,27 +20,27 @@ configuration:
       header: Schibsted Grotesk
       body: Source Sans Pro
       code: IBM Plex Mono
-    colors:
+colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f8f9fc"
+        lightgray: "#e2e4ec"
+        gray: "#6c728a"
+        darkgray: "#2a2b42"
+        dark: "#141235"
+        secondary: "#d63d7b"
+        tertiary: "#f08a30"
+        highlight: "rgba(214, 61, 123, 0.12)"
+        textHighlight: "#f08a3044"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#141235"
+        lightgray: "#252250"
+        gray: "#8a89a8"
+        darkgray: "#d6d5e3"
+        dark: "#ffffff"
+        secondary: "#d63d7b"
+        tertiary: "#f08a30"
+        highlight: "rgba(214, 61, 123, 0.2)"
+        textHighlight: "#f08a3066"
   links:
     markdownLinkResolution: shortest
   contentIndex:
