@@ -49,13 +49,3 @@ Por padrão, os motivos de afastamento já vêm cadastrados no sistema (incluind
 
 * **Selecionar o funcionário ou o motivo errado:**
   * *Como resolver:* Selecione com cuidado o motivo e os funcionários antes de salvar. Se ocorrer erro, vá até **Movimento > Afastamentos > Lista**, localize o registro e clique no ícone de **lixeira** para excluí-lo antes de lançar novamente.
-
-## 4. Perguntas para fazer ao usuário no diagnóstico
-
-1. **Onde você está tentando fazer o lançamento?** *(Confirmar se está em `Movimento > Afastamentos` e não em `Cadastros`.)*
-2. **Qual motivo você selecionou?** *(Verificar se é um motivo cadastrado como **Definitivo**, como `Demitido`.)*
-3. **A `Data final` foi preenchida com a data correta da demissão?** *(Lembrar ao usuário que ele pode ignorar a `Data início`, pois o sistema a mantém com a data atual e considera apenas a `Data final`.)*
-4. **A empresa (CNPJ) e o colaborador selecionados na busca estão corretos?** *(Garantir que o funcionário foi movido para `Funcionários Selecionados`.)*
-5. **O lançamento já aparece na aba `Lista` (em `Movimento > Afastamentos`)?** *(Se estiver incorreto, orientar a exclusão pelo ícone de lixeira e o novo lançamento.)*
-## Relacionados
-- [[Diagnóstico-Demissão.canvas|Árvore de diagnóstico]]
