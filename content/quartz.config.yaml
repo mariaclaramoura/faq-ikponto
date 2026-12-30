@@ -1,0 +1,42 @@
+configuration:
+  pageTitle: "FAQ - IKPonto WEB"
+  pageTitleSuffix: ""
+  enableSPA: true
+  enablePopovers: true
+  analytics:
+    provider: plausible
+  locale: "pt-BR"
+  baseUrl: "faq-ikponto.vercel.app"
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+  defaultDateType: modified
+  theme:
+    fontOrigin: googleFonts
+    cdnCaching: true
+    typography:
+      header: Schibsted Grotesk
+      body: Source Sans Pro
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#f8f9fc"
+        lightgray: "#e2e4ec"
+        gray: "#6c728a"
+        darkgray: "#2a2b42"
+        dark: "#141235"
+        secondary: "#d63d7b"
+        tertiary: "#f08a30"
+        highlight: "rgba(214, 61, 123, 0.12)"
+        textHighlight: "#f08a3044"
+      darkMode:
+        light: "#141235"
+        lightgray: "#252250"
+        gray: "#8a89a8"
+        darkgray: "#d6d5e3"
+        dark: "#ffffff"
+        secondary: "#d63d7b"
+        tertiary: "#f08a30"
+        highlight: "rgba(214, 61, 123, 0.2)"
+        textHighlight: "#f08a3066"
