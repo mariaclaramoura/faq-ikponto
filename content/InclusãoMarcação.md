@@ -1,5 +1,5 @@
 ---
-title: Inclusão de Marcação no IKPonto WEB
+title: Inclusão de Marcação
 ---
 # Inclusão de Marcação
 
